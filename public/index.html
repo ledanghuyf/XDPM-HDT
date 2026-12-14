@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thư viện Đại học | Tra cứu và mượn trả sách</title>
+    <meta
+      name="description"
+      content="Cổng tra cứu sách, mượn trả trực tuyến, đặt trước, gia hạn và quản lý dịch vụ Thư viện Đại học."
+    />
+    <link rel="icon" href="/favicon.svg" />
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="loading">
+        <div class="loading-mark" aria-hidden="true"></div>
+        <strong>Thư viện Đại học</strong>
+        <p>Đang tải…</p>
+      </div>
+    </div>
+    <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" popover="manual" role="status" aria-live="polite"></div>
+    <div id="print-root" aria-hidden="true"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

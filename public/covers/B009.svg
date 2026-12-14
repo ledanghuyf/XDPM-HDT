@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" font-family="'Segoe UI', 'Be Vietnam Pro', Arial, sans-serif">
+<defs><linearGradient id="shade" x1="0" y1="0" x2=".45" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient></defs>
+<rect width="300" height="420" fill="#3d5a2a"/><rect width="300" height="420" fill="url(#shade)"/>
+<g transform="translate(132 196) scale(6.4)" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 4H6l7 8-7 8h12"/></g>
+<circle cx="268" cy="388" r="70" fill="none" stroke="#fff" stroke-opacity=".12"/><circle cx="268" cy="388" r="46" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<rect width="16" height="420" fill="#000" opacity=".24"/><rect x="16" width="2" height="420" fill="#fff" opacity=".2"/>
+<text x="38" y="56" font-size="12" font-weight="700" letter-spacing="1.6" fill="#ffcb70">KHOA HỌC CƠ BẢN</text>
+<rect x="38" y="68" width="46" height="3" rx="1.5" fill="#ffcb70"/>
+<text x="38" y="112" font-size="26" font-weight="700" fill="#fff">Toán học cao</text>
+<text x="38" y="143" font-size="26" font-weight="700" fill="#fff">cấp, Tập 1: Đại</text>
+<text x="38" y="174" font-size="26" font-weight="700" fill="#fff">số và Hình học</text>
+<text x="38" y="205" font-size="26" font-weight="700" fill="#fff">giải tích</text>
+<text x="38" y="250" font-size="13" fill="#fff" fill-opacity=".85">Nguyễn Đình Trí, Tạ Văn Đĩnh,</text>
+<text x="38" y="268" font-size="13" fill="#fff" fill-opacity=".85">Nguyễn Hồ Quỳnh</text>
+<rect y="370" width="300" height="50" fill="#000" opacity=".2"/>
+<text x="38" y="400" font-size="12" fill="#fff" fill-opacity=".9" letter-spacing=".3">NXB Giáo dục · 2007</text>
+</svg>
