@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" width="300" height="420" font-family="'Segoe UI', 'Be Vietnam Pro', Arial, sans-serif">
+<defs><linearGradient id="shade" x1="0" y1="0" x2=".45" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient></defs>
+<rect width="300" height="420" fill="#8c1a1f"/><rect width="300" height="420" fill="url(#shade)"/>
+<g transform="translate(132 196) scale(6.4)" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></g>
+<circle cx="268" cy="388" r="70" fill="none" stroke="#fff" stroke-opacity=".12"/><circle cx="268" cy="388" r="46" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<rect width="16" height="420" fill="#000" opacity=".24"/><rect x="16" width="2" height="420" fill="#fff" opacity=".2"/>
+<text x="38" y="56" font-size="12" font-weight="700" letter-spacing="1.6" fill="#ffcb70">LÝ LUẬN CHÍNH TRỊ</text>
+<rect x="38" y="68" width="46" height="3" rx="1.5" fill="#ffcb70"/>
+<text x="38" y="112" font-size="21" font-weight="700" fill="#fff">Giáo trình Kinh tế</text>
+<text x="38" y="137" font-size="21" font-weight="700" fill="#fff">chính trị Mác -</text>
+<text x="38" y="162" font-size="21" font-weight="700" fill="#fff">Lênin (Dành cho bậc</text>
+<text x="38" y="187" font-size="21" font-weight="700" fill="#fff">đại học hệ không</text>
+<text x="38" y="212" font-size="21" font-weight="700" fill="#fff">chuyên lý luận chính</text>
+<text x="38" y="237" font-size="21" font-weight="700" fill="#fff">trị)</text>
+<text x="38" y="276" font-size="13" fill="#fff" fill-opacity=".85">Bộ Giáo dục và Đào tạo; Ngô</text>
+<text x="38" y="294" font-size="13" fill="#fff" fill-opacity=".85">Tuấn Nghĩa (chủ biên)</text>
+<rect y="370" width="300" height="50" fill="#000" opacity=".2"/>
+<text x="38" y="400" font-size="12" fill="#fff" fill-opacity=".9" letter-spacing=".3">NXB Chính trị quốc gia Sự thật · 2021</text>
+</svg>

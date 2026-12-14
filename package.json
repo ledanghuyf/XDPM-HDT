@@ -1,0 +1,15 @@
+{
+  "name": "thu-vien-dai-hoc",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hệ thống quản lý dịch vụ tra cứu và mượn trả sách Thư viện Đại học",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check public/app.js"
+  }
+}
